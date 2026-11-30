@@ -1,6 +1,6 @@
 # Droid Tycoon Tracker
 
-A free tracker for **Star Wars: Droid Tycoon** (Fortnite Creative).
+A free tracker for **Star Wars: Droid Tycoon** 
 
 **Open the app:** https://p3anuthead.github.io/droid-tycoon-tracker/
 
