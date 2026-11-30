@@ -2,7 +2,7 @@
 
 A free tracker for **Star Wars: Droid Tycoon** (Fortnite Creative).
 
-**Open the app:** https://p3anut369.github.io/droid-tycoon-tracker/
+**Open the app:** https://p3anuthead.github.io/droid-tycoon-tracker/
 
 It doesn't matter which file you open: `index.html` and `droid-tracker.html` both take you to the same app. `index.html` just forwards you to `droid-tracker.html`.
 
